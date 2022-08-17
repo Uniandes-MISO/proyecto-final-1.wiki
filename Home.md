@@ -1,6 +1,13 @@
 # SportsApp
 Bienvenidos al proyecto final- SportsApp wiki!
 
+### Integrantes: 
+* Cesar Andrade
+* Wilson Beltrán
+* Marby Leguizamón
+* Laura Silva
+
+
 A Continuación encontrarán la información de la arquitectura planteada para el proyecto SportsApp.
 
 1. [Entendimiento del problema](https://github.com/Uniandes-MISO/proyecto-final-1/wiki/Entendimiento)

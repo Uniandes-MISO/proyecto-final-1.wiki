@@ -4,7 +4,7 @@ Bienvenidos al proyecto final- SportsApp wiki!
 A Continuación encontrarán la información de la arquitectura planteada para el proyecto SportsApp.
 
 1. [Entendimiento del problema](https://github.com/Uniandes-MISO/proyecto-final-1/wiki/Entendimiento)
-2. [Vision, Alcance y estrategia](Vision-alcance-estrategia)
+2. [Vision, Alcance y estrategia](https://github.com/Uniandes-MISO/proyecto-final-1/wiki/Vision-alcance-estrategia)
 
 
 

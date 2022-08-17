@@ -8,4 +8,4 @@ A Continuación encontrarán la información de la arquitectura planteada para e
 
 
 También se adicionan los links a los archivos generados para las entregas semanales :
-1. Semana 1 : 
+- Entregas  

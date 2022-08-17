@@ -1,7 +1,7 @@
 # SportsApp
 Bienvenidos al proyecto final- SportsApp wiki!
 
-### Integrantes: 
+### Integrantes del equipo : 
 * Cesar Andrade
 * Wilson Beltrán
 * Marby Leguizamón

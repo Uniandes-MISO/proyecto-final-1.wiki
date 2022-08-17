@@ -1,6 +1,6 @@
 #### Diseño de arquitectura
 * [Entendimiento del problema.](Entendimiento)
-* [Vision, Alcance y estrategia](Vision-alcance-estrategia)
+* [Vision, Alcance y estrategia](Visi%C3%B3n-alcance-y-estrategia)
 
 #### Desarrollo
 

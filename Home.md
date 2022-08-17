@@ -8,4 +8,4 @@ A Continuación encontrarán la información de la arquitectura planteada para e
 
 
 También se adicionan los links a los archivos generados para las entregas semanales :
-- Entregas  
+- [Entregas](https://github.com/Uniandes-MISO/proyecto-final-1/wiki/Entregas-semanales)

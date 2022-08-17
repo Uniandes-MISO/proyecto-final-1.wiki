@@ -1,7 +1,7 @@
 A continuación se detallan los elementos generados para el entendimiento correcto del problema : 
 
 
-## Acta de constitución del proyecto : 
+### Acta de constitución del proyecto : 
 
 * Link : [ActaDeConstitucion](https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ERF6gcLXsIZCtT-GiVXK-3kBhgEwTITdivYqDBF6dgCk2Q?e=nuevA3)
 
